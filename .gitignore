@@ -1,0 +1,14 @@
+# Visual Studio / VS Code local settings
+.vs/
+.vscode/
+*.user
+
+# Build output
+Debug/
+Release/
+x64/
+build/
+*.exe
+*.obj
+*.pdb
+*.ilk
