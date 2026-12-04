@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -70,6 +70,11 @@
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
@@ -127,25 +132,25 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Algorithms.cpp" />
-    <ClCompile Include="Bike.cpp" />
-    <ClCompile Include="BST.cpp" />
-    <ClCompile Include="LinkedList.cpp" />
-    <ClCompile Include="Queue.cpp" />
-    <ClCompile Include="Source_Code.cpp" />
-    <ClCompile Include="Stack.cpp" />
-    <ClCompile Include="StationSystem.cpp" />
-    <ClCompile Include="UI.cpp" />
+    <ClCompile Include="src\Algorithms.cpp" />
+    <ClCompile Include="src\Bike.cpp" />
+    <ClCompile Include="src\BST.cpp" />
+    <ClCompile Include="src\LinkedList.cpp" />
+    <ClCompile Include="src\Queue.cpp" />
+    <ClCompile Include="src\Source_Code.cpp" />
+    <ClCompile Include="src\Stack.cpp" />
+    <ClCompile Include="src\StationSystem.cpp" />
+    <ClCompile Include="src\UI.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Algorithms.h" />
-    <ClInclude Include="Bike.h" />
-    <ClInclude Include="BST.h" />
-    <ClInclude Include="LinkedList.h" />
-    <ClInclude Include="Queue.h" />
-    <ClInclude Include="Stack.h" />
-    <ClInclude Include="StationSystem.h" />
-    <ClInclude Include="UI.h" />
+    <ClInclude Include="include\Algorithms.h" />
+    <ClInclude Include="include\Bike.h" />
+    <ClInclude Include="include\BST.h" />
+    <ClInclude Include="include\LinkedList.h" />
+    <ClInclude Include="include\Queue.h" />
+    <ClInclude Include="include\Stack.h" />
+    <ClInclude Include="include\StationSystem.h" />
+    <ClInclude Include="include\UI.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
